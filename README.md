@@ -2,7 +2,7 @@
 
 **Security Engineer | Application Security | DevSecOps | Cloud Security | Security Automation**
 
-I have 3+ years of cybersecurity experience spanning security operations, threat detection, incident response, and security engineering. I enjoy building practical security controls that make software releases more accountable and help teams detect configuration changes before they become bigger problems.
+I have 6+ years of cybersecurity experience spanning security operations, threat detection, incident response, and security engineering. I enjoy building practical security controls that make software releases more accountable and help teams detect configuration changes before they become bigger problems.
 
 ## Featured project: GateFoundry
 

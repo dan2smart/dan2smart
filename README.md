@@ -10,7 +10,7 @@ I am especially interested in the intersection of security engineering and softw
 
 ### GateFoundry — DevSecOps & Cloud Security Platform
 
-An AI-assisted engineering portfolio project that evaluates software releases against security policy and monitors selected cloud configurations for drift.
+An engineering portfolio project that evaluates software releases against security policy and monitors selected cloud configurations for drift.
 
 - Built policy-as-code release gates with explicit **PASS**, **BLOCK**, and **INCOMPLETE** decisions.
 - Integrated SAST, SCA, secrets, infrastructure-as-code, container, and controlled DAST checks into GitHub Actions.
@@ -36,7 +36,7 @@ One PostgreSQL-only test was skipped in the standard suite. Selected AWS/Azure s
 
 ### SentinelForge — Detection & Response Platform
 
-An AI-assisted cybersecurity engineering lab for investigating correlated security telemetry and exercising controlled, auditable response workflows.
+An cybersecurity engineering lab for investigating correlated security telemetry and exercising controlled, auditable response workflows.
 
 - Built telemetry ingestion, event normalization and correlation, versioned detection rules, incident timelines, and investigation dashboards.
 - Implemented tenant-scoped access, role-based permissions, duplicate suppression, replay protection, and approval-gated **simulated** response actions.

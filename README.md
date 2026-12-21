@@ -1,6 +1,6 @@
 # Daniel Salami
 
-**Cybersecurity Engineer · Security Automation · Detection & Response · Cloud Security · DevSecOps**
+**Security Engineer · Cybersecurity Engineer . Security Automation · Detection & Response · Cloud Security · DevSecOps**
 
 I build security tools and controls that help teams detect threats, investigate incidents, and ship software securely. My background includes 6+ years in cybersecurity and technical operations, with hands-on experience in enterprise managed detection and response (MXDR), SIEM engineering, cloud security, and Python automation.
 

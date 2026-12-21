@@ -1,65 +1,89 @@
-# Security Engineering Portfolio
+# Daniel Salami
 
-**Security Engineer | Application Security | DevSecOps | Cloud Security | Security Automation**
+**Cybersecurity Engineer · Security Automation · Detection & Response · Cloud Security · DevSecOps**
 
-I have 6+ years of cybersecurity experience spanning security operations, threat detection, incident response, and security engineering. I enjoy building practical security controls that make software releases more accountable and help teams detect configuration changes before they become bigger problems.
+I build security tools and controls that help teams detect threats, investigate incidents, and ship software securely. My background includes 6+ years in cybersecurity and technical operations, with hands-on experience in enterprise managed detection and response (MXDR), SIEM engineering, cloud security, and Python automation.
 
-## Featured project: GateFoundry
+I am especially interested in the intersection of security engineering and software development: turning security requirements into testable controls, reliable detections, and repeatable operational workflows.
 
-GateFoundry is an AI-assisted security engineering portfolio project focused on secure software delivery and multi-cloud configuration monitoring.
+## Featured security engineering projects
 
-| Capability | Implementation |
-| --- | --- |
-| Secure release gates | Python policy engine with explicit pass, block, and incomplete outcomes |
-| Application security | SAST, SCA, secret scanning, infrastructure-as-code scanning, container scanning, and controlled DAST |
-| DevSecOps | GitHub Actions validation, repeatable testing, and software bill of materials (SBOM) evidence |
-| Cloud security | Dedicated read-only AWS and Azure sandbox identities, scoped configuration checks, and drift detection |
-| Security governance | FastAPI reference control plane with role-based access, tenant boundaries, review workflows, and audit records |
+### GateFoundry — DevSecOps & Cloud Security Platform
 
-### Engineering approach
+An AI-assisted engineering portfolio project that evaluates software releases against security policy and monitors selected cloud configurations for drift.
+
+- Built policy-as-code release gates with explicit **PASS**, **BLOCK**, and **INCOMPLETE** decisions.
+- Integrated SAST, SCA, secrets, infrastructure-as-code, container, and controlled DAST checks into GitHub Actions.
+- Implemented scoped read-only AWS and Azure configuration assessments, baseline comparison, and drift detection.
+- Added role-based access, tenant boundaries, audit records, review workflows, SBOMs, and signed release evidence.
 
 ```text
-Authorized source snapshot
-        |
-        v
-Security checks + normalized findings
-        |
-        v
-Policy evaluation --> PASS / BLOCK / INCOMPLETE
-        |
-        v
-Release evidence and review
+Source snapshot → Security checks → Policy evaluation → Release decision + evidence
+Cloud configuration → Read-only collection → Baseline comparison → Findings / drift
 ```
 
-Cloud configuration monitoring follows a separate read-only workflow: verify the authorized identity and scope, collect selected configurations, compare them with an approved baseline, and report findings or drift.
+| Validation | Observed result |
+| --- | ---: |
+| Final CI jobs | 10/10 passed |
+| Standard automated tests | 112 passed |
+| Separate staging test suite | 9/9 passed |
 
-### Validation highlights
+One PostgreSQL-only test was skipped in the standard suite. Selected AWS/Azure sandbox checks and a controlled Azure drift-and-recovery experiment were validated.
 
-- All 10 final CI jobs passed.
-- 112 standard tests passed; one PostgreSQL-only test was skipped in the standard suite. A separate staging suite passed all nine tests.
-- Owner-operated read-only sandbox checks were validated against selected AWS and Azure network configurations.
-- A controlled Azure drift experiment detected an added network security group and returned to the baseline after removal.
-- Separate automated security review informed remediation and regression tests.
+**Stack:** Python, FastAPI, GitHub Actions, Docker, AWS, Azure, Semgrep, Bandit, Gitleaks, Checkov, Trivy, OWASP ZAP, Syft, Cosign.
 
-**Status:** Private engineering preview, not a production deployment or security certification. Source code and cloud identifiers are intentionally private. Sanitized architecture and validation evidence can be discussed during interviews.
+**Status:** Private engineering preview, not a commercial production deployment.
 
-## Technical toolkit
+### SentinelForge — Detection & Response Platform
 
-| Area | Tools and practices |
+An AI-assisted cybersecurity engineering lab for investigating correlated security telemetry and exercising controlled, auditable response workflows.
+
+- Built telemetry ingestion, event normalization and correlation, versioned detection rules, incident timelines, and investigation dashboards.
+- Implemented tenant-scoped access, role-based permissions, duplicate suppression, replay protection, and approval-gated **simulated** response actions.
+- Developed container and infrastructure deployment workflows using Docker, Terraform, and Azure; validated container persistence and encrypted off-VM backup recovery.
+- Added audit integrity checks, regression tests, detection replay, dependency audits, and recovery validation.
+
+```text
+Telemetry → Event correlation → Detection → Investigation → Approval → Response simulation
+                                   └────────────── Audit evidence ──────────────┘
+```
+
+| Validation | Observed result |
+| --- | ---: |
+| Release automated tests | 104 passed |
+| Expanded suite including lab operations | 111 passed |
+| Required CI validation jobs | 4/4 passed |
+| Final container scan | 0 HIGH/CRITICAL findings at scan time |
+
+**Stack:** Python, SQLite, REST APIs, Docker, Terraform, Azure, GitHub Actions, Linux, Trivy, automated browser testing.
+
+**Status:** Private engineering lab using synthetic test events and simulated response actions. Not a production SIEM or a live containment service.
+
+## Security engineering toolkit
+
+| Domain | Tools and practices |
 | --- | --- |
-| Application security | Bandit, Semgrep, OWASP ZAP, Gitleaks, pip-audit |
-| DevSecOps and infrastructure | GitHub Actions, Docker, Checkov, Terraform security review, Trivy, Syft, Cosign |
-| Cloud and identity | AWS, Azure, Microsoft Entra ID, IAM, least privilege, RBAC |
-| Security operations | Google SecOps (Chronicle), Splunk, MITRE ATT&CK, SIEM, incident triage, log analysis |
-| Automation and engineering | Python, Bash, PowerShell, Linux, FastAPI, SQL, JSON |
+| Detection & response | Google SecOps (Chronicle), Splunk/SPL, Microsoft Sentinel, SIEM/SOAR, EDR/XDR, MITRE ATT&CK, threat hunting, log analysis, incident response |
+| Cloud & infrastructure | AWS, Azure, IAM, Microsoft Entra ID, RBAC, least privilege, Terraform, Linux, Docker, Kubernetes |
+| Application & API security | OWASP Top 10, threat modeling, secure code review, SAST/DAST/SCA, CodeQL, Semgrep, Bandit, OWASP ZAP |
+| DevSecOps & software supply chain | GitHub Actions, Azure DevOps, Gitleaks, Checkov, Trivy, Syft, Cosign, SBOMs, policy-as-code |
+| Programming & automation | Python, Bash, PowerShell, REST APIs, SQL, JSON, FastAPI, automated testing |
+| Operational engineering | Telemetry pipelines, Bindplane, collector health, vulnerability management, Jira, ServiceNow, runbooks, backup and recovery |
 
-## What I focus on
+## Professional background
 
-- Integrating security checks into the software development lifecycle.
-- Investigating findings and validating remediation with repeatable evidence.
-- Automating cloud configuration assessments using least-privilege access.
-- Improving detection coverage, auditability, and operational reliability.
+- Enterprise MXDR, security telemetry, detection tuning, incident investigations, and automation.
+- Cloud and application security assessments, infrastructure hardening, and secure CI/CD practices.
+- Collaboration with developers, QA, security operations, and infrastructure teams to validate fixes and improve release reliability.
 
-## Let's connect
+## Certifications
 
-Open to discussing remote Security Engineering, Application Security, DevSecOps, Cloud Security, and Security Automation opportunities.
+CompTIA Security+ · CompTIA CySA+ · CompTIA Linux+ · AWS Certified Cloud Practitioner · Splunk Core Certified User
+
+## Connect
+
+Open to opportunities in Cybersecurity Engineering, Security Automation, Detection & Response, Cloud Security, Security Engineering, and DevSecOps.
+
+[LinkedIn](https://www.linkedin.com/in/daniel-salam/)
+
+The featured projects are private portfolio work. Sanitized architecture, engineering decisions, and validation evidence can be discussed during interviews. No customer data, credentials, private source code, or cloud deployment identifiers are published here.

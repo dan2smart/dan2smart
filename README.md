@@ -36,7 +36,7 @@ One PostgreSQL-only test was skipped in the standard suite. Selected AWS/Azure s
 
 ### SentinelForge — Detection & Response Platform
 
-An cybersecurity engineering lab for investigating correlated security telemetry and exercising controlled, auditable response workflows.
+A cybersecurity engineering lab for investigating correlated security telemetry and exercising controlled, auditable response workflows.
 
 - Built telemetry ingestion, event normalization and correlation, versioned detection rules, incident timelines, and investigation dashboards.
 - Implemented tenant-scoped access, role-based permissions, duplicate suppression, replay protection, and approval-gated **simulated** response actions.
